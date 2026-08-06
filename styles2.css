@@ -1,0 +1,48 @@
+body {
+    font-size: 24px;
+}
+
+.red {
+    color: red;
+}
+
+.bold {
+    front-weight:bold;
+}
+
+/*Цвета для списка (все разные и не черный)*/
+.color1 {
+    color:blue;
+}
+.color2 {
+    color:green;
+}
+.color3 {
+    color:blueviolet;
+}
+.color4 {
+    color:pink;
+}
+
+/*Размеры для слов - все разные*/
+.size1 {
+    font-size: 8px;
+}
+.size2 {
+    font-size: 10px;
+}
+.size3 {
+    font-size: 12px;
+}
+.size4 {
+    font-size: 14px;
+}
+.size5 {
+    font-size: 16px;
+}
+.size6 {
+    font-size: 18px;
+}
+.size7 {
+    font-size: 20px;
+}
